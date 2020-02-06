@@ -4,7 +4,7 @@
 
 Need statement: A pharmaceutical company handles many analytical tests every day. Titration is simple but essential step in process. Company wishes to have a machine that conducts the titration of chemicals so that chemists can focus on more complicated analytical tools.
 
-1.1 Question and answer
+## 1.1 Question and answer
 
 
 
@@ -25,7 +25,7 @@ Need statement: A pharmaceutical company handles many analytical tests every day
 
 
 
-1.2 Basic survey and requirements
+## 1.2 Basic survey and requirements
 
                          
 
@@ -37,7 +37,7 @@ Need statement: A pharmaceutical company handles many analytical tests every day
 | 4. | Time to make a single titration | The machine must be able to do single titration in 3 minutes |
 | 5. | Materials to be used | Materials used to build, must be light weighted |
 
-1.3 Identifying Client&#39;s Objectives
+## 1.3 Identifying Client&#39;s Objectives
 
 _Step1_: Prepare a list of design objectives
 
@@ -52,13 +52,14 @@ _Step1_: Prepare a list of design objectives
 
 
 
-Problem definition version 1.1: Design a automatic titrating robot, which is able to do accurate and faster titration, it should be portable, user friendly and must work on electricity
+### Problem definition version 1.1: 
+Design a automatic titrating robot, which is able to do accurate and faster titration, it should be portable, user friendly and must work on electricity
 
 
 
 
 
-1.4 Identify constraints
+## 1.4 Identify constraints
 
 _Step 1_: prepare a list of design constraints
 
@@ -75,13 +76,14 @@ _Step 1_: prepare a list of design constraints
 
 
 
-Problem definition version 1.2: Design a automatic titrating robot, which is able to do accurate and faster titration, it should be portable, user friendly and must work on electricity, Machine should able to do acid-base titration, size of machine must not exceed the volume of 2 cubic ft, budget to build the machine should not exceed Rs 4000, it should perform a single titration in 3 minutes, should be light weighted, should work fine for at least  8 to 10 attempts.
+### Problem definition version 1.2: 
+Design a automatic titrating robot, which is able to do accurate and faster titration, it should be portable, user friendly and must work on electricity, Machine should able to do acid-base titration, size of machine must not exceed the volume of 2 cubic ft, budget to build the machine should not exceed Rs 4000, it should perform a single titration in 3 minutes, should be light weighted, should work fine for at least  8 to 10 attempts.
 
 
 
 
 
-1.5 Establish Functions
+## 1.5 Establish Functions
 
 Ste 1: Prepare a list of design functions
 
@@ -98,4 +100,5 @@ Ste 1: Prepare a list of design functions
 | 7. | Control addition of titrant from burette |
 | 8. | Control shaking of conical flask |
 
-Problem definition version 1.3: Design a automatic titrating robot, which is able to do accurate and faster titration, it should be portable, user friendly and must work on electricity, Machine should able to do acid-base titration, size of machine must not exceed the volume of 2 cubic ft, budget to build the machine should not exceed Rs 4000, it should perform a single titration in 3 minutes, should be light weighted, should work fine for at least 8 to 10 attempts. Machine must not perform titration in case if the conical flask is empty, it must alert the user after completion of titration,it must automatically rotate knob and control flow of titrant into conical flask, and it should automatically shake conical flask and casing should be done.
+### Problem definition version 1.3: 
+Design a automatic titrating robot, which is able to do accurate and faster titration, it should be portable, user friendly and must work on electricity, Machine should able to do acid-base titration, size of machine must not exceed the volume of 2 cubic ft, budget to build the machine should not exceed Rs 4000, it should perform a single titration in 3 minutes, should be light weighted, should work fine for at least 8 to 10 attempts. Machine must not perform titration in case if the conical flask is empty, it must alert the user after completion of titration,it must automatically rotate knob and control flow of titrant into conical flask, and it should automatically shake conical flask and casing should be done.
