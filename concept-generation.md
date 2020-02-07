@@ -26,7 +26,7 @@
 | Sl.no | objectives | weightages |
 | --- | --- | --- |
 | 1. | Portability | 5 |
-| 2. | Ease of use | 4 |
+| 2. | user friendly | 4 |
 | 3. | Cost | 7 |
 | 4. | use of standard parts | 2 |
 
@@ -49,11 +49,11 @@
 | --- | --- | --- | --- | --- | --- |
 | User friendly | 4 | + | Datum | + | + |
 | Cost | 7 | ++ | Datum | 0 | ++ |
-| Portability | 5 | - | Datum | - | - |
+| Portability | 5 | 0 | Datum | 0 | 0 |
 | use of standard parts | 2 | -- | Datum | + | - |
 | +scores |   | 18 | 0 | 6 | 18 |
-| -scores |   | -9 | 0 | -5 | -7 |
-| Total |   | 9 | 0 | 1 | 11 |
+| -scores |   | -4 | 0 | 0 | -2 |
+| Total |   | 14 | 0 | 6 | 16 |
 
 
 
@@ -73,7 +73,7 @@
 | Concept 1 |   |   |   |
 |   | User friendly | + | it can perform titration efficiently |
 |   | cost | ++ | Cost is less compared to datum |
-|   | portability | - | Portable as separate units |
+|   | portability | 0 | it is portable |
 |   | use of standard parts | -- | Parts must be altered to buid the machine |
 | Concept 2 |   |   |   |
 |   | User friendly | Datum | It can perform titration faster |
@@ -83,12 +83,12 @@
 | Concept 3 |   |   |   |
 |   | User friendly | + | It can perform titration efficiently |
 |   | Cost | 0 | Cost is almost same compared to datum |
-|   | Portability | - | Portable as separate parts |
+|   | Portability | 0 | it is portable |
 |   | Use of standard parts | - | Some parts are altered |
 | Concept 4 |   |   |   |
 |   | User friendly | + | It can perform titration efficiently |
-|   | Cost | ++ | It is less compared to datum |
-|   | portability | - | Portable as separate parts |
+|   | Cost | ++ | cost is less compared to datum |
+|   | portability | 0 | it is portable |
 |   | Use of standard parts | - | Some parts are altered |
 # 
 ## selected design
