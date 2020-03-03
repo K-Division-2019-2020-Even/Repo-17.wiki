@@ -44,7 +44,7 @@
 ![sub system 1](https://github.com/K-Division-2019-2020-Even/Repo-17/blob/master/Screenshot%20(80).png)
 # 
 ### sub system 2:
-![sub sytem 2](https://github.com/K-Division-2019-2020-Even/Repo-17/blob/master/Screenshot%20(67).png)
+![sub system 2](https://github.com/K-Division-2019-2020-Even/Repo-17/blob/master/Screenshot%20(84).png)
 # 
 ### overall : 
 ![overall](https://github.com/K-Division-2019-2020-Even/Repo-17/blob/master/Screenshot%20(82).png) 
