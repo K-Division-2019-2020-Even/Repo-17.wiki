@@ -48,3 +48,24 @@
 # 
 ### overall : 
 ![overall](https://github.com/K-Division-2019-2020-Even/Repo-17/blob/master/Screenshot%20(82).png) 
+##  Motor sizing
+
+Total weight acting on dc motor= 200 grams\*9.8N =1960g-N
+
+Torque required in kgcm=m\*r= 1.96kg-N\*2.5cm =4.9kgcm
+
+Total weight acting on stepper motor=50 grams\*9.8N=490g-N
+
+Torque required in kgcm=m\*r=0.49kg-N\*2cm=0.98kgcm
+
+##  Battery sizing
+
+Maximum curretnt drawn by dc motor =0.3 A
+
+Maximum current drawn by arduino =0.1 A
+
+Total current required =0.1+0.3=0.4 A
+
+Total backup requires = 3 hours
+
+Battery size required =3\*0.4=1.2 Ah
