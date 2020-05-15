@@ -1,105 +1,54 @@
 # Program 
 
-#include<Stepper.h>
- 
-const int steps Per Revolution=200; //change thist of it the number of stepsper revolution
+#include <Servo.h>
+const int buzzer = 10; //buzzer to arduino pin 9
+int ledPin = 13;
+int val = 0;     // variable for reading the pin st
+Servo myservo;  // create servo object to control a servo
+               // a maximum of eight servo objects can be created
 
-//for your motor
- 
-//initialize the stepper library onpinion through 11:
+int pos = 0;    // variable to store the servo position
 
-SteppermyStepper(stepsPerRevolution,7,8,9,10);
-
-
-
-voidsetup(){
-
-Serial.begin(9600);
- 
-Serial.begin(9600);
- 
-//set the speed at 60rpm:
-
-myStepper.setSpeed(60);
- 
-//initialize the serialport:
- 
-Serial.begin(9600);
- 
-pinMode(3,INPUT);
- 
+void setup()
+{
+    pinMode(ledPin, OUTPUT);
+  pinMode(buzzer, OUTPUT); // Set buzzer - pin 9 as an output
+ myservo.attach(9);
+  Serial.begin(9600);
 pinMode(12,OUTPUT);
- 
-pinMode(11,OUTPUT);
- 
-pinMode(7,OUTPUT);
- 
-pinMode(8,OUTPUT);
- 
-pinMode(9,OUTPUT);
- 
-pinMode(10,OUTPUT);
-
+// attaches the servo on pin 9 to the servo object
 }
- 
-voidloop(){
- 
-intIR_state=digitalRead(3);
- 
-//put your main code here,to run repeatedly:
 
-Serial.println(IR_state);
 
-if(IR_state==0)
-
+void loop()
 {
-
-//step one revolution in the other direction:
-
-Serial.println("counterclockwise");
-
-myStepper.step(-stepsPerRevolution);
-
-delay(500);
-
-digitalWrite(11,LOW);
-
-digitalWrite(12,LOW);
-
-digitalWrite(7,LOW);
-
-digitalWrite(8,LOW);
-
-digitalWrite(9,LOW);
-
-digitalWrite(10,LOW);
-
-}
-
-if(IR_state==1)
-
-{
-
-//step one revolution in one direction:
-
-Serial.println("clockwise");
-
-myStepper.step(stepsPerRevolution);
-
-delay(500);
-
-digitalWrite(11,HIGH);
-
-digitalWrite(12,HIGH);
-
-digitalWrite(7,HIGH);
-
-digitalWrite(8,HIGH);
-
-digitalWrite(9,HIGH);
-
-digitalWrite(10,HIGH);
-
-}
+ for(pos = 0; pos < 180; pos += 1)  // goes from 0 degrees to 180 degrees
+ {                                  // in steps of 1 degree
+   myservo.write(pos);
+    digitalWrite(12,HIGH);
+  delay(10);
+ digitalWrite(12,LOW);// tell servo to go to position in variable 'pos'
+   delay(15);                       // waits 15ms for the servo to reach the position
+ }
+ for(pos = 180; pos>=1; pos-=1)     // goes from 180 degrees to 0 degrees
+ {                                
+   myservo.write(pos);              // tell servo to go to position in variable 'pos'
+    delay(15);
+    digitalWrite(ledPin, LOW);
+    tone(buzzer, 1000); // Send 1KHz sound signal...
+  delay(1000);// ...for 1 sec
+ 
+   digitalWrite(ledPin, HIGH);
+  noTone(buzzer);     // Stop sound...
+  delay(1000);        // ...for 1sec 
+// waits 15ms for the servo to reach the position
+ }
+   digitalWrite(ledPin, LOW);
+    tone(buzzer, 1000); // Send 1KHz sound signal...
+  delay(1000);// ...for 1 sec
+ 
+   digitalWrite(ledPin, HIGH);
+  noTone(buzzer);     // Stop sound...
+  delay(1000);        // ...for 1sec 
 
 }
