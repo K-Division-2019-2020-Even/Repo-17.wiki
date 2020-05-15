@@ -51,5 +51,4 @@ void loop()
   delay(1000);        // ...for 1sec 
 
 }
-
-#Circuit 
+## Circuit
