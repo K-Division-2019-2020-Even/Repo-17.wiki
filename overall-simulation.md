@@ -98,4 +98,4 @@ delay(1000);        // ...for 1sec
 ![circuit](https://github.com/K-Division-2019-2020-Even/Repo-17/blob/master/screenshot%20circuit.png)
 
 ## simulation:
-[https://www.tinkercad.com/things/egrw2eB4OSe](simulation)
+[https://www.tinkercad.com/things/egrw2eB4OSe-titration-circuit](https://www.tinkercad.com/things/egrw2eB4OSe-titration-circuit)
