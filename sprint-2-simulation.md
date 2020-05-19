@@ -56,8 +56,8 @@ void loop()
 
 
 ## circuit:
-![https://github.com/K-Division-2019-2020-Even/Repo-17/blob/master/Screenshot%20(469).png](https://github.com/K-Division-2019-2020-Even/Repo-17/blob/master/Screenshot%20(469).png)
+![https://github.com/K-Division-2019-2020-Even/Repo-17/blob/master/Screenshot%20(475).png](https://github.com/K-Division-2019-2020-Even/Repo-17/blob/master/Screenshot%20(475).png)
 
 ## simulation:
 
-[https://www.tinkercad.com/things/btbey9qJufj-surprising-esboo-turing/editel?tenant=circuits](https://www.tinkercad.com/things/btbey9qJufj-surprising-esboo-turing/editel?tenant=circuits)
+[https://www.tinkercad.com/things/bYW29q2SUne-sprint-2](https://www.tinkercad.com/things/bYW29q2SUne-sprint-2)
