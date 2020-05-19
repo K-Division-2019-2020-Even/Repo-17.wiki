@@ -60,4 +60,4 @@ void loop()
 
 ## simulation:
 
-[https://www.tinkercad.com/things/bYW29q2SUne-sprint-2](https://www.tinkercad.com/things/bYW29q2SUne-sprint-2)
+[https://www.tinkercad.com/things/bYW29q2SUne-sprint-2/editel](https://www.tinkercad.com/things/bYW29q2SUne-sprint-2/editel)
